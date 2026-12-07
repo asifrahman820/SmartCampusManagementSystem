@@ -1,6 +1,6 @@
 # Smart Campus Management System
 
-A Flask and MySQL application for student and staff accounts, attendance, and timetables.
+A Flask and MySQL application for student and staff accounts, attendance, timetables, and room bookings.
 
 ## Setup
 
@@ -12,3 +12,7 @@ A Flask and MySQL application for student and staff accounts, attendance, and ti
 6. Start the local app with `python app.py` and open `http://127.0.0.1:5000`.
 
 Run the automated tests with `python -m pytest -q`.
+
+## Git workflow
+
+`main` holds the integrated project. Asif works from `asif` and Parvez works from `parvez`. Open a pull request into `main` when a change is ready. Asif coordinates review and merging as team lead.
